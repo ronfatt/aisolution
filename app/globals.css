@@ -1,26 +1,54 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f7f6f1;
+  --foreground: #21312d;
+  --surface: #eef5f0;
+  --surface-strong: #dceae2;
+  --primary: #2d7468;
+  --primary-strong: #245f55;
+  --accent: #d5ebdf;
+  --accent-foreground: #205146;
+  --muted-foreground: #5a6d68;
+  --border: #d7e4dd;
+  --ring: #7eb7a2;
+  --danger: #ca5c67;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-manrope);
+  --font-serif: var(--font-cormorant);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  border-color: var(--border);
+}
+
+html,
+body {
+  min-height: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(202, 231, 220, 0.65), transparent 28%),
+    linear-gradient(180deg, #f8f7f2 0%, #f3f1ea 100%);
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(45, 116, 104, 0.18);
+}
+
+.shell-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.45) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.45) 1px, transparent 1px);
+  background-position: center;
+  background-size: 44px 44px;
 }
